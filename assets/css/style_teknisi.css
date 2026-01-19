@@ -1,0 +1,93 @@
+/* Custom styles for the Teknisi Dashboard */
+
+body {
+  background-color: #e8f5e9; /* Light green background */
+  font-family: "Poppins", sans-serif;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Keep the existing navbar style as it's already green */
+.navbar.bg-success {
+    background: linear-gradient(135deg, #198754, #28a745) !important;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease-in-out;
+}
+
+.card-header {
+  background-color: #fff;
+  border-bottom: 1px solid #e9ecef;
+  font-weight: 600;
+  padding: 1rem 1.5rem;
+  border-radius: 12px 12px 0 0 !important;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #c8e6c9; /* Lighter green for hover */
+  transform: scale(1.01);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.badge {
+  padding: 0.6em 0.9em;
+  border-radius: 50px;
+  font-weight: 500;
+  font-size: 0.75rem;
+  letter-spacing: 0.3px;
+}
+
+.btn-group-sm > .btn {
+  padding: 0.25rem 0.6rem;
+  font-size: 0.8rem;
+}
+
+.btn-group-vertical .btn {
+  width: 120px;
+}
+
+.statistic-card {
+  background: linear-gradient(135deg, #4caf50, #66bb6a); /* Green gradient */
+  color: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.statistic-card .icon {
+  font-size: 2.5rem;
+  color: white;
+  opacity: 0.8;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.statistic-card .number {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: white;
+}
+
+.statistic-card .label {
+  font-size: 1rem;
+  color: white;
+  font-weight: 500;
+}
+
+.modal-header {
+  background: linear-gradient(135deg, #198754, #28a745) !important;
+}
+
+.alert.alert-success {
+  background-color: #e6f9f0;
+  border-left: 5px solid #198754;
+  color: #146c43;
+}

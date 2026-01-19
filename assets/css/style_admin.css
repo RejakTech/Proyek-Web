@@ -1,0 +1,127 @@
+/* Custom styles for the Admin Dashboard */
+
+body {
+    background-color: #f3e5f5; /* Light purple background */
+    font-family: "Poppins", sans-serif;
+}
+
+.sidebar {
+    width: 260px;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #6a1b9a, #4a148c); /* Purple gradient */
+    color: white;
+    transition: all 0.3s;
+    box-shadow: 5px 0 15px rgba(0,0,0,0.1);
+}
+
+.sidebar-header {
+    padding: 1.5rem;
+    font-weight: 700;
+    font-size: 1.2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar a {
+    color: #e1bee7;
+    text-decoration: none;
+    padding: 1rem 1.5rem;
+    display: block;
+    transition: all 0.2s ease-in-out;
+    border-left: 4px solid transparent;
+}
+
+.sidebar a:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.sidebar a.active {
+    background: #8e24aa;
+    color: white;
+    font-weight: 600;
+    border-left-color: #ab47bc;
+}
+
+.sidebar a i {
+    margin-right: 0.8rem;
+    width: 20px;
+}
+
+/* This overrides the inline style in the PHP file */
+.w-100 {
+    background-color: #f3e5f5 !important;
+}
+
+
+.stat-card {
+    border-radius: 12px;
+    padding: 1.5rem;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.stat-card .icon {
+    position: absolute;
+    right: 15px;
+    bottom: 0;
+    font-size: 4rem;
+    opacity: 0.3;
+    transform: rotate(-15deg);
+}
+
+.stat-card h2 {
+    font-weight: 800;
+    font-size: 2.5rem;
+}
+
+/* Updated stat card colors to match the purple theme */
+.bg-primary-soft { background-color: #ab47bc; }
+.bg-success-soft { background-color: #7e57c2; }
+.bg-warning-soft { background-color: #5e35b1; }
+.bg-info-soft { background-color: #4527a0; }
+
+
+.card {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.card-header {
+    background-color: #fff;
+    border-bottom: 1px solid #e9ecef;
+    font-weight: 600;
+    padding: 1rem 1.5rem;
+    border-radius: 12px 12px 0 0 !important;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #e1bee7; /* Light purple for hover */
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .sidebar {
+        position: fixed;
+        left: -260px;
+        z-index: 1050;
+    }
+    .sidebar.show {
+        left: 0;
+    }
+    .sidebar-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.5);
+        z-index: 1040;
+        display: none;
+    }
+    .sidebar-overlay.show {
+        display: block;
+    }
+}

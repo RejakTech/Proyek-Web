@@ -1,0 +1,74 @@
+/* Custom styles for Cari Teknisi Page */
+
+body {
+    background-color: #e3f2fd; /* Light blue background */
+    font-family: "Poppins", sans-serif;
+}
+
+.search-banner {
+    background: linear-gradient(135deg, #0d6efd, #0099ff);
+    padding: 4rem 2rem;
+    border-radius: 18px;
+    margin-bottom: 3rem;
+    color: white;
+    box-shadow: 0 15px 35px rgba(13, 110, 253, 0.2);
+}
+
+.search-banner h1 {
+    font-weight: 800;
+}
+
+.card-teknisi {
+    border-radius: 18px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    background-color: #fff;
+}
+
+.card-teknisi:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+.img-cover {
+    height: 220px;
+    object-fit: cover;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+}
+
+.badge-rating {
+    font-size: 0.9rem;
+    padding: 0.5em 0.8em;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    border-radius: 50px;
+    font-weight: 600;
+    padding: 0.6rem 1.2rem;
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+    transform: translateY(-2px);
+}
+
+.btn-outline-success {
+    border-radius: 50px;
+    font-weight: 600;
+    padding: 0.6rem 1.2rem;
+    color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-outline-success:hover {
+    background-color: #0d6efd;
+    color: #fff;
+}
